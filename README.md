@@ -1,4 +1,4 @@
-# Belajar Git
+# Belajar Git & GitHub
 
 Repo latihan untuk mempelajari alur Git dan GitHub dari nol.
 
