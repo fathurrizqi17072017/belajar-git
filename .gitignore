@@ -1,0 +1,18 @@
+# Hasil kompilasi Java — dibuat ulang otomatis oleh javac
+*.class
+*.jar
+
+# === Editor & IDE ===
+.vscode/
+.idea/
+*.iml
+nbproject/
+build/
+dist/
+out/
+bin/
+
+# === File sistem operasi ===
+Thumbs.db
+desktop.ini
+.DS_Store
